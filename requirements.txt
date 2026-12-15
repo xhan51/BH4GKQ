@@ -1,0 +1,8 @@
+numpy
+sherpa-onnx
+sounddevice
+PyAudio
+pyaudiowpatch
+
+# 打包
+pyinstaller

@@ -1,0 +1,33 @@
+# 模型与运行时（体积大，见 docs/MODELS.md）
+/models/
+/llama/
+*.gguf
+*.onnx
+
+# 构建产物
+/build/
+/release/
+/release_dbg/
+/build_onefile/
+/dist/
+*.spec
+__pycache__/
+*.pyc
+
+# 运行产物
+/recordings/
+/doctor_report.txt
+/selftest.txt
+/auto_result.txt
+/devices.txt
+/play.log
+
+# 开发草稿脚本与截图
+/tools/_*
+/ui_*.png
+/brand.png
+*.bak.py
+
+# 环境
+.venv/
+.env

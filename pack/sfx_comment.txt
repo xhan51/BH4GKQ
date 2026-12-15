@@ -1,0 +1,13 @@
+;@!@
+Path=%LOCALAPPDATA%\BH4GKQ
+Setup=postsetup.bat
+Silent=2
+Overwrite=1
+Title=BH4GKQ 同声传译 安装程序
+Text
+正在安装 BH4GKQ 同声传译
+翻译模型 + 识别模型 + 推理引擎，共约 3.7 GB
+解包需要 1~3 分钟，装完会自动启动程序。
+Text
+;@!@
+-
