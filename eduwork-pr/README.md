@@ -32,3 +32,10 @@ PR.md                    PR 标题与描述
 
 这台机器目前没有 GitHub 登录（没有 gh CLI，也没有凭据管理器条目）。
 推送前需要在浏览器里登录 GitHub，或者由本人手动执行 git push。
+## 本地已准备（本机状态）
+
+- 本仓库已 git init，commit `267fd22`（30 个文件，不含模型）
+- EduWork 浅克隆在 `D:\EduWork-pr`，分支 `feat/live-caption`，commit `01f4ea7`
+  （只加了 `docs/proposals/live-caption/README.md` 与 `README_EN.md`）
+- 已在该分支运行 `node scripts/check-source-docs.mjs`：838 files / 1157 links / broken: []
+- 补丁：`eduwork-pr/live-caption.patch`
