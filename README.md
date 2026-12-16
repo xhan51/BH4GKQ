@@ -43,6 +43,8 @@ Windows 桌面同声传译工具：把**电脑正在播放的声音**（视频�
 
 `BH4GKQ-Setup-1.0.exe`（2.55 GB）
 
+> 本仓库只托管源码与文档：安装包体积超出 GitHub 托管范围，未随仓库发布；可按下方「打包」一节自行构建。
+
 - 双击即可；装到 `%LOCALAPPDATA%\BH4GKQ`，自动创建桌面 / 开始菜单图标，可在「设置 → 应用」中卸载
 - 内置全部组件：SenseVoice、Zipformer、Silero VAD、Hy-MT3-1.8B Q8_0、llama.cpp CUDA 运行时
 - 装完自动启动；断网也能用
