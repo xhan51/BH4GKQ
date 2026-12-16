@@ -4,8 +4,8 @@ import wave, time, os, sys
 import numpy as np
 import sherpa_onnx
 
-MODELS = r"D:\HySimul\models"
-AUDIO  = r"D:\HySimul\testaudio"
+MODELS = os.environ.get("HYSIMUL_MODELS", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models"))
+AUDIO  = os.environ.get("HYSIMUL_AUDIO", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "samples"))
 SR = 16000
 
 def read_wav(path):
