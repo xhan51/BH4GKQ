@@ -7,7 +7,7 @@
 
 只加文档，不改代码。
 
-背景：现有一个独立的 Windows 参考实现已完成并在本机实测（系统声音回环 / 麦克风、Silero VAD、
+背景：现有一个独立的 Windows 参考实现（https://github.com/xhan51/BH4GKQ）已完成并在本机实测（系统声音回环 / 麦克风、Silero VAD、
 SenseVoice 多语言识别、Hy-MT3-1.8B 本地翻译、悬浮字幕条、副屏投屏、txt/srt 记录；
 端到端 0.3–1.8 s）。项目是 Python + Tkinter，不适合直接塞进公版仓库，所以先提案，再按评审意见实现插件。
 
