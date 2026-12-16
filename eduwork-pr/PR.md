@@ -1,3 +1,5 @@
+> 本 PR 的提案与参考实现由 **EduWork（DeepSeek Harness）辅助编写**。
+
 ## 问题与修改
 
 新增 `docs/proposals/live-caption/README.md` 与 `README_EN.md`：提议在 EduWork 中提供同声传译字幕能力
@@ -23,3 +25,7 @@ SenseVoice 多语言识别、Hy-MT3-1.8B 本地翻译、悬浮字幕条、副屏
 - 模型（约 3.6 GB）不进仓库，由插件在首次启用时下载或指向本地目录；
 - 首版建议仅 Windows x64，macOS 另议；
 - 模型许可：Hy-MT3 Apache-2.0、SenseVoice FunASR v1.1（署名）、Silero VAD MIT、llama.cpp MIT。
+
+## 说明
+
+本提案与参考实现（BH4GKQ 本地同声传译字幕工具，Python + Tkinter）由 [EduWork](https://github.com/ECNU/EduWork)（DeepSeek Harness）辅助编写：需求梳理、代码、测试与文档均在 EduWork 会话中完成并联调验证。

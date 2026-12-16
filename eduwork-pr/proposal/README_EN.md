@@ -1,5 +1,7 @@
 # Live interpretation captions proposal
 
+> Note: this proposal and its reference implementation were written with the assistance of EduWork (DeepSeek Harness).
+
 [简体中文](README.md) | **English**
 
 Status: draft. Not implemented in the public edition yet; a working standalone reference implementation exists for Windows.
@@ -52,5 +54,5 @@ Package size and memory; interactions with #119 (bundled Node/Python runtime); s
 
 ## References
 
-- Reference implementation: this repository (BH4GKQ local live interpretation captions)
+- Reference implementation: a standalone Windows app, BH4GKQ (Python + Tkinter); code can be shared after review or in a separate repository
 - Related: #127 (DSH plugin call), #146 (voice input proposal)

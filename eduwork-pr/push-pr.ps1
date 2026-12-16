@@ -1,4 +1,4 @@
-# 读取 token，自动完成：fork EduWork -> 推送 feat/live-caption -> 开 Draft PR
+﻿# 读取 token，自动完成：fork EduWork -> 推送 feat/live-caption -> 开 Draft PR
 param(
   [string]$TokenFile = 'D:\logs\pat.txt',
   [string]$Upstream = 'ECNU/EduWork',
@@ -31,7 +31,7 @@ Write-Host ('fork: ' + $user + '/' + $name)
 git -C $RepoDir remote remove fork 2>$null | Out-Null
 git -C $RepoDir remote add fork ('https://github.com/' + $user + '/' + $name + '.git')
 # 用凭据管理器存 token（不写进 remote URL）
-$cred = 'protocol=https`nhost=github.com`nusername=x-access-token`npassword=' + $token + '`n'
+$cred = @('protocol=https', 'host=github.com', 'username=x-access-token', ('password=' + $token), '') -join "`n"
 $cred | git credential approve
 $env:GIT_TERMINAL_PROMPT = '0'
 git -C $RepoDir push fork $Branch 2>&1 | ForEach-Object { $_ }
